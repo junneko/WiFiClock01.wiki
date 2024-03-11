@@ -66,5 +66,5 @@ NTPサーバ指定画面<BR>
 タイマ1～4個別に、動作モード、動作曜日(複数選択可)、ON時刻、OFF時刻を設定することができる。<BR>
 <BR>
 ステータス画面<BR>
-![Screenshot_20240309-205534188](https://github.com/junneko/WiFiClock01/assets/6045304/17f7136f-07c6-4cc7-9470-f46a73c527ac)<BR>
+![Screenshot_20240309-205534188](https://github.com/junneko/WiFiClock01/assets/6045304/852b0bba-aeff-4d25-aab6-54484efc799d)<BR>
 KDB-WiFi-Clock01の状態が表示される。
