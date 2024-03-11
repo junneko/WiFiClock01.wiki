@@ -58,7 +58,13 @@ Webブラウザで192.168.4.1にアクセスすると、設定画面が表示さ
 初期は、192.168.1.100/24,ゲートウェイやDNSサーバは192.168.1.1で登録されている<BR>
 <BR>
 NTPサーバ指定画面<BR>
-![Screenshot_20240309-205439433](https://github.com/junneko/WiFiClock01/assets/6045304/6641d9e9-f64f-46a3-895b-ca7a112ebc06)
+![Screenshot_20240309-205439433](https://github.com/junneko/WiFiClock01/assets/6045304/6641d9e9-f64f-46a3-895b-ca7a112ebc06)<BR>
 時刻を取得するNTPサーバを設定する。初期は、この3つが登録されている。<BR>
 <BR>
-
+ウィークリータイマ設定画面<BR>
+![Screenshot_20240309-205505536](https://github.com/junneko/WiFiClock01/assets/6045304/e2e3ffda-150e-4755-8e5d-18bf2d2c9a5c)<BR>
+タイマ1～4個別に、動作モード、動作曜日(複数選択可)、ON時刻、OFF時刻を設定することができる。<BR>
+<BR>
+ステータス画面<BR>
+![Screenshot_20240309-205534188](https://github.com/junneko/WiFiClock01/assets/6045304/17f7136f-07c6-4cc7-9470-f46a73c527ac)<BR>
+KDB-WiFi-Clock01の状態が表示される。
